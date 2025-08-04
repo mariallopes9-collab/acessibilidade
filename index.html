@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acessibilidade</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mozilla+Headline:wdth,wght@112.5,200..700&family=Ranchers&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mozilla+Headline:wdth,wght@112.5,200..700&family=Ranchers&display=swap" rel="stylesheet">
+
+</head>
+<style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0d3ed;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            background-color: #b20068;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-family: "Mozilla Headline", sans-serif;
+            font-size: 35px;
+            border-radius: 90px;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 30px auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 18px;
+            font-family: "Mozilla Headline", sans-serif;
+            font-size: 20px;
+        }
+
+        h1 {
+            font-size: 2em;
+        }
+
+        p {
+            line-height: 1.6;
+            text-align: justify;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <h1>Leitura Acessível com VLibras</h1>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main>
+        <p>
+            A acessibilidade é um direito fundamental que garante a todas as pessoas a participação plena na sociedade.
+            No contexto digital, ferramentas como o VLibras desempenham um papel essencial ao permitir que pessoas surdas
+            tenham acesso a conteúdos em Língua Brasileira de Sinais (Libras). O trecho a seguir é um exemplo de como um
+            simples conteúdo textual pode ser enriquecido com recursos de acessibilidade. A leitura é uma ponte que liga
+            mundos distintos. Através das palavras, exploramos ideias, compreendemos culturas e expandimos nossa visão de
+            mundo. Quando tornamos a leitura acessível, estamos democratizando o conhecimento e promovendo a inclusão
+            social. É essencial que desenvolvedores e criadores de conteúdo adotem práticas acessíveis em seus projetos.
+            Assim, todos podem ter acesso à informação, independentemente de suas habilidades físicas ou sensoriais.
+        </p>
+    </main>
+
+    <!-- VLibras Widget -->
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+</body>
+</html>
+
+</body>
+</html>
